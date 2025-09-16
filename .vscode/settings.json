@@ -1,0 +1,9 @@
+{
+    "python.defaultInterpreterPath": "./spark-olist-env/bin/python",
+    "jupyter.jupyterServerType": "local",
+    "python.linting.enabled": true,
+    "python.linting.pylintEnabled": true,
+    "files.associations": {
+        "*.py": "python"
+    }
+}
